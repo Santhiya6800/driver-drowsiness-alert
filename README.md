@@ -25,12 +25,7 @@ python Driver\ Drowsiness\ Detection.py
 
 ## Author
 
-👤 **Neelanjan Manna**
-
-* Website: https://neelanjanmanna.ml/
-* Twitter: [@NeelanjanManna](https://twitter.com/NeelanjanManna)
-* Github: [@neelanjan00](https://github.com/neelanjan00)
-* LinkedIn: [@neelanjan00](https://linkedin.com/in/neelanjan00)
+👤 **santhiya rangaraj**
 
 ## Show your support
 
